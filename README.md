@@ -9,7 +9,7 @@ Outside of work, I design and direct indie projects under **Cyber Studios** — 
 ## Featured projects
 
 - **[OBD Diagnostic Dashboard](https://github.com/gregcarlson-dev/obd-diagnostic-dashboard)** — Browser-based OBD-II diagnostics over Web Serial to a USB ELM327 adapter: live gauges, plain-English trouble-code explanations, rough repair estimates, and a mechanic-ready report. Read-only by design.
-- **[The Texas Experience](https://github.com/gregcarlson-dev/the-texas-experience)** — An interactive guide to 1,483 places across 1,049 Texas towns, with an exact state border drawn from all 254 Census county polygons. Mobile app-style PWA plus a full desktop layout.
+- **[The Texas Experience](https://github.com/gregcarlson-dev/the-texas-experience)** — An interactive guide to 3,407 places across 2,100+ Texas towns, with an exact state border drawn from all 254 Census county polygons. Mobile app-style PWA plus a full desktop layout.
 - **[FloMo 360°](https://github.com/gregcarlson-dev/flomo-360)** — A 360° local map of Flower Mound, Texas: 48 spots covering deals, trails, and local favorites.
 - **[BTX 360° — Burleson](https://github.com/gregcarlson-dev/btx-360-burleson)** — The same 360° map treatment for Burleson, Texas: 79 spots.
 - **[Stomp and Boogie](https://github.com/gregcarlson-dev/stomp-and-boogie)** — A browser dance game with MediaPipe pose tracking that runs fully offline, plus the V4 design spec (multiplayer, neon-skeleton mode, identity-locked players).
