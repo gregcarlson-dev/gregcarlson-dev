@@ -1,12 +1,12 @@
 # Greg Carlson
 
-**AI tools builder** · Burleson, Texas · Cyber Studios
+**AI tools builder** · Burleson, Texas
 
 **[View my portfolio](https://gregcarlson-dev.github.io)**
 
-In my day job I build AI tools used by project managers and business analysts. That includes a Copilot agent and notebook system that tracks M&A deals and their implementation across roughly a dozen acquisitions a year — following up requirement gaps, reviewing open decisions, and keeping each deal's record current.
+I build AI tools professionally, including agents and other internal tools for the company I work for.
 
-Outside of work, I design and direct indie projects under **Cyber Studios** — practical tools, maps, and games, built with AI agents under my direction. The projects below were designed and directed by me and built with AI agents; the version histories and changelogs are the real build records.
+On my own time I design and direct practical tools, maps and games, built with AI agents under my direction. The version histories and changelogs are the build records.
 
 ## Selected work
 
