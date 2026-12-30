@@ -2,7 +2,7 @@
 
 **AI tools builder** · Burleson, Texas
 
-**[View my portfolio](https://gregcarlson-dev.github.io)**
+**[View my portfolio](https://gregcarlson-dev.github.io)** · **[LinkedIn](https://www.linkedin.com/in/greg-carlson-91877663)**
 
 I build AI tools professionally, including agents and other internal tools for the company I work for.
 
